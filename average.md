@@ -9,8 +9,8 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | LFI | LO–NPA | NPA | PA | PCF | ÉAC | LÉ–EÉLV | G·s | PRG | PRG–LC | PS–PP | Agir–UDI | R–MoDem–H | LR | DlF | RN | REC | LP | AR | LE | LFH | LO | GJ | R! | UPR | W |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 14–21% <br> 13–20 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 1–5% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 9–14% <br> 8–13 | N/A <br> N/A | 9–14% <br> 8–13 | 9–18% <br> 9–16 | 1–3% <br> 0 | 29–36% <br> 27–34 | 2–5% <br> 0–4 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–3% <br> 0 | 0–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
-| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| N/A | Poll Average | 14–21% <br> 14–20 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–4% <br> 0 | N/A <br> N/A | 1–5% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 9–14% <br> 8–13 | N/A <br> N/A | 8–14% <br> 7–13 | 10–17% <br> 9–16 | 1–3% <br> 0 | 29–38% <br> 27–35 | 2–5% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–3% <br> 0 | 0–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 17–22% <br> 16–19 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 11–14% <br> 10–13 | N/A <br> N/A | 7–10% <br> 6–9 | 11–16% <br> 10–14 | 2–4% <br> 0 | 33–39% <br> 31–36 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 14–18% <br> 12–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 9–13% <br> 8–12 | N/A <br> N/A | 10–14% <br> 9–13 | 14–18% <br> 12–17 | 1–3% <br> 0 | 30–36% <br> 28–34 | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 16–21% <br> 15–20 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 9–13% <br> 8–12 | N/A <br> N/A | 9–12% <br> 8–11 | 14–17% <br> 12–16 | 1–2% <br> 0 | 28–33% <br> 26–31 | 3–5% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
@@ -60,28 +60,28 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0.0% | 17.9% | 15.5–19.9% |14.8–20.5% | 14.3–21.0% | 13.5–22.1% |
+| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0.0% | 18.2% | 15.8–20.1% |15.0–20.7% | 14.5–21.2% | 13.6–22.2% |
 | <a href="#lutte-ouvrière–nouveau-parti-anticapitaliste-(gue/ngl)">Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#nouveau-parti-anticapitaliste-(gue/ngl)">Nouveau Parti anticapitaliste (GUE/NGL)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#parti-animaliste-(gue/ngl)">Parti animaliste (GUE/NGL)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#parti-communiste-français-(gue/ngl)">Parti communiste français (GUE/NGL)</a> | 0.0% | 1.9% | 1.0–2.8% |0.9–3.1% | 0.8–3.3% | 0.6–3.8% |
+| <a href="#parti-communiste-français-(gue/ngl)">Parti communiste français (GUE/NGL)</a> | 0.0% | 2.1% | 1.1–3.0% |0.9–3.3% | 0.8–3.5% | 0.6–4.0% |
 | <a href="#écologie-au-centre-(greens/efa)">Écologie au centre (Greens/EFA)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#les-écologistes-–-europe-écologie-les-verts-(greens/efa)">Les Écologistes – Europe Écologie Les Verts (Greens/EFA)</a> | 0.0% | 1.7% | 0.9–4.0% |0.8–4.4% | 0.7–4.8% | 0.5–5.4% |
+| <a href="#les-écologistes-–-europe-écologie-les-verts-(greens/efa)">Les Écologistes – Europe Écologie Les Verts (Greens/EFA)</a> | 0.0% | 1.4% | 0.8–3.8% |0.6–4.3% | 0.6–4.7% | 0.4–5.4% |
 | <a href="#génération·s,-le-mouvement-(s&d)">Génération·s, le mouvement (S&D)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#parti-radical-de-gauche-(s&d)">Parti radical de gauche (S&D)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#parti-radical-de-gauche–la-convention-(s&d)">Parti radical de gauche–La Convention (S&D)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#parti-socialiste–place-publique-(s&d)">Parti socialiste–Place Publique (S&D)</a> | 0.0% | 11.1% | 9.4–13.4% |9.0–13.9% | 8.6–14.3% | 7.9–15.0% |
+| <a href="#parti-socialiste–place-publique-(s&d)">Parti socialiste–Place Publique (S&D)</a> | 0.0% | 11.4% | 9.6–13.5% |9.1–14.0% | 8.7–14.3% | 7.9–15.1% |
 | <a href="#agir,-la-droite-constructive–union-des-démocrates-et-indépendants-(re)">Agir, la droite constructive–Union des démocrates et indépendants (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0.0% | 11.7% | 10.1–13.4% |9.7–13.9% | 9.4–14.2% | 8.8–14.9% |
-| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0.0% | 14.2% | 10.2–16.6% |9.7–17.1% | 9.4–17.6% | 8.8–18.5% |
-| <a href="#debout-la-france-(ecr)">Debout la France (ECR)</a> | 0.0% | 2.0% | 1.0–2.9% |0.9–3.2% | 0.8–3.3% | 0.6–3.7% |
-| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0.0% | 32.3% | 30.0–34.7% |29.4–35.5% | 28.9–36.1% | 28.0–37.4% |
-| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0.0% | 3.6% | 2.7–4.5% |2.4–4.7% | 2.2–4.9% | 1.9–5.4% |
+| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0.0% | 11.2% | 8.4–13.3% |7.9–13.7% | 7.5–14.1% | 6.9–14.9% |
+| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0.0% | 13.9% | 10.4–16.4% |9.9–17.0% | 9.5–17.4% | 8.9–18.4% |
+| <a href="#debout-la-france-(ecr)">Debout la France (ECR)</a> | 0.0% | 2.1% | 1.1–3.0% |0.9–3.2% | 0.8–3.4% | 0.6–3.8% |
+| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0.0% | 32.9% | 30.2–36.1% |29.6–36.9% | 29.1–37.5% | 28.1–38.7% |
+| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0.0% | 3.5% | 2.6–4.4% |2.4–4.7% | 2.2–4.9% | 1.9–5.3% |
 | <a href="#les-patriotes-(ni)">Les Patriotes (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#alliance-rurale-(*)">Alliance Rurale (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#l’engagement-(*)">L’Engagement (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#la-france-humaniste-(*)">La France humaniste (*)</a> | 0.0% | 1.0% | 0.4–2.2% |0.3–2.5% | 0.2–2.7% | 0.1–3.2% |
-| <a href="#lutte-ouvrière-(*)">Lutte Ouvrière (*)</a> | 0.0% | 1.0% | 0.7–1.5% |0.6–1.7% | 0.5–1.9% | 0.4–2.2% |
+| <a href="#la-france-humaniste-(*)">La France humaniste (*)</a> | 0.0% | 1.0% | 0.5–2.0% |0.3–2.4% | 0.3–2.6% | 0.1–3.1% |
+| <a href="#lutte-ouvrière-(*)">Lutte Ouvrière (*)</a> | 0.0% | 1.0% | 0.7–1.5% |0.6–1.7% | 0.5–1.8% | 0.4–2.2% |
 | <a href="#mouvement-des-gilets-jaunes-(*)">Mouvement des gilets jaunes (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#résistons!-(*)">Résistons! (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#union-populaire-républicaine-(*)">Union populaire républicaine (*)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -102,13 +102,13 @@ Only polls for which at least the sample size has been published are included in
 | 5.5–6.5% | 0% | 100% |  |
 | 6.5–7.5% | 0.2% | 100% |  |
 | 7.5–8.5% | 2% | 99.8% |  |
-| 8.5–9.5% | 10% | 98% |  |
-| 9.5–10.5% | 22% | 88% |  |
-| 10.5–11.5% | 27% | 66% | Median |
-| 11.5–12.5% | 18% | 39% |  |
-| 12.5–13.5% | 13% | 21% |  |
-| 13.5–14.5% | 7% | 8% |  |
-| 14.5–15.5% | 1.4% | 1.5% |  |
+| 8.5–9.5% | 8% | 98% |  |
+| 9.5–10.5% | 18% | 90% |  |
+| 10.5–11.5% | 25% | 72% | Median |
+| 11.5–12.5% | 21% | 47% |  |
+| 12.5–13.5% | 17% | 26% |  |
+| 13.5–14.5% | 8% | 9% |  |
+| 14.5–15.5% | 1.5% | 2% |  |
 | 15.5–16.5% | 0.1% | 0.1% |  |
 | 16.5–17.5% | 0% | 0% |  |
 
@@ -119,8 +119,8 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 3% | 100% | Last Result |
-| 0.5–1.5% | 88% | 97% | Median |
-| 1.5–2.5% | 9% | 9% |  |
+| 0.5–1.5% | 89% | 97% | Median |
+| 1.5–2.5% | 8% | 8% |  |
 | 2.5–3.5% | 0.1% | 0.1% |  |
 | 3.5–4.5% | 0% | 0% |  |
 
@@ -140,18 +140,17 @@ Only polls for which at least the sample size has been published are included in
 | 6.5–7.5% | 0% | 100% |  |
 | 7.5–8.5% | 0.2% | 100% |  |
 | 8.5–9.5% | 3% | 99.8% |  |
-| 9.5–10.5% | 11% | 96% |  |
-| 10.5–11.5% | 11% | 85% |  |
-| 11.5–12.5% | 8% | 74% |  |
-| 12.5–13.5% | 9% | 66% |  |
-| 13.5–14.5% | 12% | 57% | Median |
-| 14.5–15.5% | 18% | 45% |  |
-| 15.5–16.5% | 17% | 27% |  |
-| 16.5–17.5% | 8% | 10% |  |
-| 17.5–18.5% | 2% | 3% |  |
-| 18.5–19.5% | 0.4% | 0.4% |  |
+| 9.5–10.5% | 9% | 97% |  |
+| 10.5–11.5% | 9% | 88% |  |
+| 11.5–12.5% | 10% | 79% |  |
+| 12.5–13.5% | 14% | 69% |  |
+| 13.5–14.5% | 16% | 55% | Median |
+| 14.5–15.5% | 17% | 39% |  |
+| 15.5–16.5% | 14% | 22% |  |
+| 16.5–17.5% | 6% | 8% |  |
+| 17.5–18.5% | 2% | 2% |  |
+| 18.5–19.5% | 0.3% | 0.3% |  |
 | 19.5–20.5% | 0% | 0% |  |
-| 20.5–21.5% | 0% | 0% |  |
 
 ### Reconquête (ESN)
 
@@ -161,10 +160,10 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 7% | 100% |  |
-| 2.5–3.5% | 39% | 93% |  |
-| 3.5–4.5% | 45% | 54% | Median |
-| 4.5–5.5% | 8% | 9% |  |
+| 1.5–2.5% | 8% | 100% |  |
+| 2.5–3.5% | 44% | 92% |  |
+| 3.5–4.5% | 41% | 48% | Median |
+| 4.5–5.5% | 7% | 7% |  |
 | 5.5–6.5% | 0.2% | 0.2% |  |
 | 6.5–7.5% | 0% | 0% |  |
 
@@ -187,33 +186,18 @@ Only polls for which at least the sample size has been published are included in
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0.6% | 100% |  |
-| 13.5–14.5% | 3% | 99.4% |  |
-| 14.5–15.5% | 7% | 97% |  |
-| 15.5–16.5% | 11% | 90% |  |
-| 16.5–17.5% | 18% | 78% |  |
-| 17.5–18.5% | 25% | 60% | Median |
-| 18.5–19.5% | 20% | 35% |  |
-| 19.5–20.5% | 10% | 14% |  |
-| 20.5–21.5% | 3% | 5% |  |
-| 21.5–22.5% | 0.9% | 1.2% |  |
+| 12.5–13.5% | 0.4% | 100% |  |
+| 13.5–14.5% | 2% | 99.5% |  |
+| 14.5–15.5% | 6% | 97% |  |
+| 15.5–16.5% | 9% | 92% |  |
+| 16.5–17.5% | 16% | 82% |  |
+| 17.5–18.5% | 25% | 66% | Median |
+| 18.5–19.5% | 23% | 41% |  |
+| 19.5–20.5% | 13% | 19% |  |
+| 20.5–21.5% | 5% | 6% |  |
+| 21.5–22.5% | 1.2% | 1.4% |  |
 | 22.5–23.5% | 0.2% | 0.2% |  |
 | 23.5–24.5% | 0% | 0% |  |
-
-### Les Écologistes – Europe Écologie Les Verts (Greens/EFA)
-
-*For a full overview of the results for this party, see the [Les Écologistes – Europe Écologie Les Verts (Greens/EFA)](party-lesécologistes–europeécologielesvertsgreensefa.html) page.*
-
-| Voting Intentions | Probability | Accumulated | Special Marks |
-|:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0.8% | 100% | Last Result |
-| 0.5–1.5% | 43% | 99.2% |  |
-| 1.5–2.5% | 28% | 57% | Median |
-| 2.5–3.5% | 12% | 29% |  |
-| 3.5–4.5% | 12% | 16% |  |
-| 4.5–5.5% | 4% | 4% |  |
-| 5.5–6.5% | 0.4% | 0.4% |  |
-| 6.5–7.5% | 0% | 0% |  |
 
 ### Renaissance–Mouvement démocrate–Horizons (RE)
 
@@ -227,18 +211,60 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 0% | 100% |  |
 | 4.5–5.5% | 0% | 100% |  |
-| 5.5–6.5% | 0% | 100% |  |
-| 6.5–7.5% | 0% | 100% |  |
-| 7.5–8.5% | 0.2% | 100% |  |
-| 8.5–9.5% | 3% | 99.8% |  |
-| 9.5–10.5% | 16% | 97% |  |
-| 10.5–11.5% | 27% | 81% |  |
-| 11.5–12.5% | 26% | 54% | Median |
-| 12.5–13.5% | 19% | 28% |  |
-| 13.5–14.5% | 7% | 9% |  |
-| 14.5–15.5% | 1.2% | 1.3% |  |
+| 5.5–6.5% | 0.2% | 100% |  |
+| 6.5–7.5% | 3% | 99.8% |  |
+| 7.5–8.5% | 8% | 97% |  |
+| 8.5–9.5% | 10% | 89% |  |
+| 9.5–10.5% | 14% | 79% |  |
+| 10.5–11.5% | 22% | 65% | Median |
+| 11.5–12.5% | 21% | 43% |  |
+| 12.5–13.5% | 15% | 22% |  |
+| 13.5–14.5% | 6% | 7% |  |
+| 14.5–15.5% | 0.9% | 1.0% |  |
 | 15.5–16.5% | 0.1% | 0.1% |  |
 | 16.5–17.5% | 0% | 0% |  |
+
+### Les Écologistes – Europe Écologie Les Verts (Greens/EFA)
+
+*For a full overview of the results for this party, see the [Les Écologistes – Europe Écologie Les Verts (Greens/EFA)](party-lesécologistes–europeécologielesvertsgreensefa.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 2% | 100% | Last Result |
+| 0.5–1.5% | 52% | 98% | Median |
+| 1.5–2.5% | 23% | 46% |  |
+| 2.5–3.5% | 10% | 23% |  |
+| 3.5–4.5% | 10% | 13% |  |
+| 4.5–5.5% | 3% | 3% |  |
+| 5.5–6.5% | 0.3% | 0.3% |  |
+| 6.5–7.5% | 0% | 0% |  |
+
+### Debout la France (ECR)
+
+*For a full overview of the results for this party, see the [Debout la France (ECR)](party-deboutlafranceecr.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 0.2% | 100% | Last Result |
+| 0.5–1.5% | 25% | 99.8% |  |
+| 1.5–2.5% | 47% | 75% | Median |
+| 2.5–3.5% | 26% | 28% |  |
+| 3.5–4.5% | 1.3% | 1.3% |  |
+| 4.5–5.5% | 0% | 0% |  |
+
+### Parti communiste français (GUE/NGL)
+
+*For a full overview of the results for this party, see the [Parti communiste français (GUE/NGL)](party-particommunistefrançaisguengl.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 0.2% | 100% | Last Result |
+| 0.5–1.5% | 24% | 99.8% |  |
+| 1.5–2.5% | 49% | 76% | Median |
+| 2.5–3.5% | 25% | 27% |  |
+| 3.5–4.5% | 2% | 2% |  |
+| 4.5–5.5% | 0% | 0.1% |  |
+| 5.5–6.5% | 0% | 0% |  |
 
 ### Rassemblement national (PfE)
 
@@ -273,46 +299,21 @@ Only polls for which at least the sample size has been published are included in
 | 23.5–24.5% | 0% | 100% |  |
 | 24.5–25.5% | 0% | 100% |  |
 | 25.5–26.5% | 0% | 100% |  |
-| 26.5–27.5% | 0.2% | 100% |  |
-| 27.5–28.5% | 1.2% | 99.8% |  |
-| 28.5–29.5% | 5% | 98.7% |  |
-| 29.5–30.5% | 11% | 94% |  |
-| 30.5–31.5% | 18% | 83% |  |
-| 31.5–32.5% | 21% | 66% | Median |
-| 32.5–33.5% | 19% | 45% |  |
-| 33.5–34.5% | 13% | 25% |  |
-| 34.5–35.5% | 7% | 12% |  |
-| 35.5–36.5% | 3% | 5% |  |
-| 36.5–37.5% | 1.1% | 2% |  |
-| 37.5–38.5% | 0.3% | 0.4% |  |
-| 38.5–39.5% | 0.1% | 0.1% |  |
-| 39.5–40.5% | 0% | 0% |  |
-
-### Parti communiste français (GUE/NGL)
-
-*For a full overview of the results for this party, see the [Parti communiste français (GUE/NGL)](party-particommunistefrançaisguengl.html) page.*
-
-| Voting Intentions | Probability | Accumulated | Special Marks |
-|:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0.2% | 100% | Last Result |
-| 0.5–1.5% | 29% | 99.8% |  |
-| 1.5–2.5% | 53% | 70% | Median |
-| 2.5–3.5% | 16% | 18% |  |
-| 3.5–4.5% | 1.3% | 1.3% |  |
-| 4.5–5.5% | 0% | 0% |  |
-
-### Debout la France (ECR)
-
-*For a full overview of the results for this party, see the [Debout la France (ECR)](party-deboutlafranceecr.html) page.*
-
-| Voting Intentions | Probability | Accumulated | Special Marks |
-|:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 0.2% | 100% | Last Result |
-| 0.5–1.5% | 31% | 99.8% |  |
-| 1.5–2.5% | 45% | 69% | Median |
-| 2.5–3.5% | 23% | 24% |  |
-| 3.5–4.5% | 1.1% | 1.1% |  |
-| 4.5–5.5% | 0% | 0% |  |
+| 26.5–27.5% | 0.1% | 100% |  |
+| 27.5–28.5% | 0.9% | 99.9% |  |
+| 28.5–29.5% | 4% | 98.9% |  |
+| 29.5–30.5% | 9% | 95% |  |
+| 30.5–31.5% | 14% | 87% |  |
+| 31.5–32.5% | 17% | 73% |  |
+| 32.5–33.5% | 16% | 55% | Median |
+| 33.5–34.5% | 14% | 39% |  |
+| 34.5–35.5% | 11% | 25% |  |
+| 35.5–36.5% | 8% | 15% |  |
+| 36.5–37.5% | 4% | 7% |  |
+| 37.5–38.5% | 2% | 2% |  |
+| 38.5–39.5% | 0.5% | 0.6% |  |
+| 39.5–40.5% | 0.1% | 0.1% |  |
+| 40.5–41.5% | 0% | 0% |  |
 
 ### La France humaniste (*)
 
@@ -320,10 +321,10 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 16% | 100% | Last Result |
-| 0.5–1.5% | 60% | 84% | Median |
-| 1.5–2.5% | 20% | 24% |  |
-| 2.5–3.5% | 4% | 4% |  |
+| 0.0–0.5% | 14% | 100% | Last Result |
+| 0.5–1.5% | 66% | 86% | Median |
+| 1.5–2.5% | 17% | 20% |  |
+| 2.5–3.5% | 3% | 3% |  |
 | 3.5–4.5% | 0.1% | 0.1% |  |
 | 4.5–5.5% | 0% | 0% |  |
 
@@ -338,7 +339,7 @@ Only polls for which at least the sample size has been published are included in
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0 | 17 | 14–19 |14–19 | 13–20 | 12–21 |
+| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0 | 17 | 14–19 |14–19 | 14–20 | 12–21 |
 | <a href="#lutte-ouvrière–nouveau-parti-anticapitaliste-(gue/ngl)">Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#nouveau-parti-anticapitaliste-(gue/ngl)">Nouveau Parti anticapitaliste (GUE/NGL)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#parti-animaliste-(gue/ngl)">Parti animaliste (GUE/NGL)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
@@ -350,11 +351,11 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#parti-radical-de-gauche–la-convention-(s&d)">Parti radical de gauche–La Convention (S&D)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#parti-socialiste–place-publique-(s&d)">Parti socialiste–Place Publique (S&D)</a> | 0 | 10 | 9–12 |8–13 | 8–13 | 7–14 |
 | <a href="#agir,-la-droite-constructive–union-des-démocrates-et-indépendants-(re)">Agir, la droite constructive–Union des démocrates et indépendants (RE)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0 | 11 | 9–12 |9–13 | 8–13 | 8–14 |
-| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0 | 13 | 9–15 |9–16 | 9–16 | 8–17 |
+| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0 | 10 | 8–12 |7–13 | 7–13 | 6–14 |
+| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0 | 12 | 9–15 |9–16 | 9–16 | 8–17 |
 | <a href="#debout-la-france-(ecr)">Debout la France (ECR)</a> | 0 | 0 | 0 |0 | 0 | 0 |
-| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0 | 31 | 28–33 |27–34 | 27–34 | 26–35 |
-| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0 | 0 | 0 |0 | 0–4 | 0–4 |
+| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0 | 31 | 28–34 |27–34 | 27–35 | 26–36 |
+| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0 | 0 | 0 |0 | 0 | 0–4 |
 | <a href="#les-patriotes-(ni)">Les Patriotes (NI)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#alliance-rurale-(*)">Alliance Rurale (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#l’engagement-(*)">L’Engagement (*)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
@@ -385,17 +386,17 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.7% | 100% |  |
-| 13 | 2% | 99.3% |  |
-| 14 | 15% | 97% |  |
-| 15 | 15% | 82% |  |
-| 16 | 17% | 67% |  |
-| 17 | 25% | 51% | Median |
-| 18 | 15% | 26% |  |
-| 19 | 8% | 11% |  |
+| 12 | 0.5% | 100% |  |
+| 13 | 2% | 99.4% |  |
+| 14 | 12% | 98% |  |
+| 15 | 12% | 86% |  |
+| 16 | 16% | 74% |  |
+| 17 | 32% | 57% | Median |
+| 18 | 15% | 25% |  |
+| 19 | 8% | 10% |  |
 | 20 | 2% | 3% |  |
-| 21 | 0.5% | 0.7% |  |
-| 22 | 0.1% | 0.2% |  |
+| 21 | 0.4% | 0.6% |  |
+| 22 | 0.1% | 0.1% |  |
 | 23 | 0% | 0% |  |
 
 ### Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL)
@@ -440,12 +441,12 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.0% | 100% | Last Result, Median |
-| 1 | 0% | 1.0% |  |
-| 2 | 0% | 1.0% |  |
-| 3 | 0% | 1.0% |  |
-| 4 | 0.4% | 1.0% |  |
-| 5 | 0.6% | 0.6% |  |
+| 0 | 99.2% | 100% | Last Result, Median |
+| 1 | 0% | 0.8% |  |
+| 2 | 0% | 0.8% |  |
+| 3 | 0% | 0.8% |  |
+| 4 | 0.3% | 0.8% |  |
+| 5 | 0.5% | 0.5% |  |
 | 6 | 0% | 0% |  |
 
 ### Génération·s, le mouvement (S&D)
@@ -481,14 +482,14 @@ Only polls for which at least the sample size has been published are included in
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
 | 6 | 0.1% | 100% |  |
-| 7 | 0.9% | 99.9% |  |
-| 8 | 6% | 99.0% |  |
-| 9 | 25% | 93% |  |
-| 10 | 29% | 68% | Median |
-| 11 | 16% | 39% |  |
-| 12 | 17% | 23% |  |
-| 13 | 5% | 6% |  |
-| 14 | 0.7% | 0.9% |  |
+| 7 | 0.7% | 99.9% |  |
+| 8 | 5% | 99.2% |  |
+| 9 | 20% | 94% |  |
+| 10 | 26% | 74% | Median |
+| 11 | 24% | 47% |  |
+| 12 | 18% | 24% |  |
+| 13 | 5% | 5% |  |
+| 14 | 0.7% | 0.8% |  |
 | 15 | 0.1% | 0.1% |  |
 | 16 | 0% | 0% |  |
 
@@ -511,18 +512,17 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0% | 100% |  |
-| 6 | 0% | 100% |  |
-| 7 | 0.1% | 100% |  |
-| 8 | 3% | 99.9% |  |
-| 9 | 20% | 97% |  |
-| 10 | 21% | 77% |  |
-| 11 | 31% | 56% | Median |
-| 12 | 17% | 25% |  |
-| 13 | 7% | 8% |  |
-| 14 | 1.1% | 1.1% |  |
-| 15 | 0.1% | 0.1% |  |
-| 16 | 0% | 0% |  |
+| 5 | 0.1% | 100% |  |
+| 6 | 2% | 99.9% |  |
+| 7 | 6% | 98% |  |
+| 8 | 12% | 92% |  |
+| 9 | 18% | 80% |  |
+| 10 | 17% | 62% | Median |
+| 11 | 25% | 45% |  |
+| 12 | 13% | 20% |  |
+| 13 | 6% | 7% |  |
+| 14 | 0.9% | 0.9% |  |
+| 15 | 0% | 0% |  |
 
 ### Les Républicains (EPP)
 
@@ -541,15 +541,15 @@ Only polls for which at least the sample size has been published are included in
 | 6 | 0% | 100% |  |
 | 7 | 0.1% | 100% |  |
 | 8 | 2% | 99.9% |  |
-| 9 | 10% | 98% |  |
-| 10 | 13% | 87% |  |
-| 11 | 10% | 75% |  |
-| 12 | 10% | 65% |  |
-| 13 | 15% | 55% | Median |
-| 14 | 18% | 41% |  |
-| 15 | 15% | 23% |  |
-| 16 | 5% | 7% |  |
-| 17 | 2% | 2% |  |
+| 9 | 8% | 98% |  |
+| 10 | 11% | 90% |  |
+| 11 | 14% | 79% |  |
+| 12 | 16% | 65% | Median |
+| 13 | 16% | 49% |  |
+| 14 | 15% | 33% |  |
+| 15 | 12% | 18% |  |
+| 16 | 4% | 6% |  |
+| 17 | 1.5% | 2% |  |
 | 18 | 0.1% | 0.1% |  |
 | 19 | 0% | 0% |  |
 
@@ -595,20 +595,21 @@ Only polls for which at least the sample size has been published are included in
 | 21 | 0% | 100% |  |
 | 22 | 0% | 100% |  |
 | 23 | 0% | 100% |  |
-| 24 | 0.1% | 100% |  |
-| 25 | 0.2% | 99.9% |  |
-| 26 | 2% | 99.7% |  |
-| 27 | 5% | 98% |  |
-| 28 | 10% | 93% |  |
-| 29 | 12% | 84% |  |
-| 30 | 21% | 72% |  |
-| 31 | 20% | 50% | Median |
-| 32 | 16% | 30% |  |
-| 33 | 7% | 13% |  |
-| 34 | 4% | 6% |  |
-| 35 | 2% | 2% |  |
-| 36 | 0.1% | 0.2% |  |
-| 37 | 0% | 0% |  |
+| 24 | 0% | 100% |  |
+| 25 | 0.2% | 100% |  |
+| 26 | 2% | 99.8% |  |
+| 27 | 4% | 98% |  |
+| 28 | 8% | 95% |  |
+| 29 | 10% | 87% |  |
+| 30 | 17% | 77% |  |
+| 31 | 17% | 60% | Median |
+| 32 | 16% | 43% |  |
+| 33 | 15% | 27% |  |
+| 34 | 8% | 12% |  |
+| 35 | 3% | 4% |  |
+| 36 | 0.8% | 0.8% |  |
+| 37 | 0.1% | 0.1% |  |
+| 38 | 0% | 0% |  |
 
 ### Reconquête (ESN)
 
@@ -618,11 +619,11 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 97% | 100% | Last Result, Median |
-| 1 | 0% | 3% |  |
-| 2 | 0% | 3% |  |
-| 3 | 0% | 3% |  |
-| 4 | 2% | 3% |  |
+| 0 | 98% | 100% | Last Result, Median |
+| 1 | 0% | 2% |  |
+| 2 | 0% | 2% |  |
+| 3 | 0% | 2% |  |
+| 4 | 2% | 2% |  |
 | 5 | 0.3% | 0.3% |  |
 | 6 | 0% | 0% |  |
 
@@ -697,16 +698,16 @@ Only polls for which at least the sample size has been published are included in
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Rassemblement national (PfE) | 0 | 31 | 0% | 28–33 | 27–34 | 27–34 | 26–35 |
-| La France insoumise (GUE/NGL) – Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL) – Nouveau Parti anticapitaliste (GUE/NGL) – Parti animaliste (GUE/NGL) – Parti communiste français (GUE/NGL) | 0 | 17 | 0% | 14–19 | 14–19 | 13–20 | 12–21 |
-| Les Républicains (EPP) | 0 | 13 | 0% | 9–15 | 9–16 | 9–16 | 8–17 |
-| Agir, la droite constructive–Union des démocrates et indépendants (RE) – Renaissance–Mouvement démocrate–Horizons (RE) | 0 | 11 | 0% | 9–12 | 9–13 | 8–13 | 8–14 |
+| Rassemblement national (PfE) | 0 | 31 | 0% | 28–34 | 27–34 | 27–35 | 26–36 |
+| La France insoumise (GUE/NGL) – Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL) – Nouveau Parti anticapitaliste (GUE/NGL) – Parti animaliste (GUE/NGL) – Parti communiste français (GUE/NGL) | 0 | 17 | 0% | 14–19 | 14–19 | 14–20 | 12–21 |
+| Les Républicains (EPP) | 0 | 12 | 0% | 9–15 | 9–16 | 9–16 | 8–17 |
 | Génération·s, le mouvement (S&D) – Parti radical de gauche (S&D) – Parti radical de gauche–La Convention (S&D) – Parti socialiste–Place Publique (S&D) | 0 | 10 | 0% | 9–12 | 8–13 | 8–13 | 7–14 |
-| Reconquête (ESN) | 0 | 0 | 0% | 0 | 0 | 0–4 | 0–4 |
+| Agir, la droite constructive–Union des démocrates et indépendants (RE) – Renaissance–Mouvement démocrate–Horizons (RE) | 0 | 10 | 0% | 8–12 | 7–13 | 7–13 | 6–14 |
 | Alliance Rurale (*) – La France humaniste (*) – Lutte Ouvrière (*) – L’Engagement (*) – Mouvement des gilets jaunes (*) – Résistons! (*) – Union populaire républicaine (*) – Walwari (*) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Debout la France (ECR) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Les Patriotes (NI) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
 | Les Écologistes – Europe Écologie Les Verts (Greens/EFA) – Écologie au centre (Greens/EFA) | 0 | 0 | 0% | 0 | 0 | 0 | 0–5 |
+| Reconquête (ESN) | 0 | 0 | 0% | 0 | 0 | 0 | 0–4 |
 
 ### Rassemblement national (PfE)
 
@@ -738,20 +739,21 @@ Only polls for which at least the sample size has been published are included in
 | 21 | 0% | 100% |  |
 | 22 | 0% | 100% |  |
 | 23 | 0% | 100% |  |
-| 24 | 0.1% | 100% |  |
-| 25 | 0.2% | 99.9% |  |
-| 26 | 2% | 99.7% |  |
-| 27 | 5% | 98% |  |
-| 28 | 10% | 93% |  |
-| 29 | 12% | 84% |  |
-| 30 | 21% | 72% |  |
-| 31 | 20% | 50% | Median |
-| 32 | 16% | 30% |  |
-| 33 | 7% | 13% |  |
-| 34 | 4% | 6% |  |
-| 35 | 2% | 2% |  |
-| 36 | 0.1% | 0.2% |  |
-| 37 | 0% | 0% |  |
+| 24 | 0% | 100% |  |
+| 25 | 0.2% | 100% |  |
+| 26 | 2% | 99.8% |  |
+| 27 | 4% | 98% |  |
+| 28 | 8% | 95% |  |
+| 29 | 10% | 87% |  |
+| 30 | 17% | 77% |  |
+| 31 | 17% | 60% | Median |
+| 32 | 16% | 43% |  |
+| 33 | 15% | 27% |  |
+| 34 | 8% | 12% |  |
+| 35 | 3% | 4% |  |
+| 36 | 0.8% | 0.8% |  |
+| 37 | 0.1% | 0.1% |  |
+| 38 | 0% | 0% |  |
 
 ### La France insoumise (GUE/NGL) – Lutte Ouvrière–Nouveau Parti anticapitaliste (GUE/NGL) – Nouveau Parti anticapitaliste (GUE/NGL) – Parti animaliste (GUE/NGL) – Parti communiste français (GUE/NGL)
 
@@ -771,17 +773,17 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.7% | 100% |  |
-| 13 | 2% | 99.3% |  |
-| 14 | 15% | 97% |  |
-| 15 | 15% | 82% |  |
-| 16 | 17% | 67% |  |
-| 17 | 25% | 51% | Median |
-| 18 | 15% | 26% |  |
-| 19 | 8% | 11% |  |
+| 12 | 0.5% | 100% |  |
+| 13 | 2% | 99.4% |  |
+| 14 | 12% | 98% |  |
+| 15 | 12% | 86% |  |
+| 16 | 16% | 74% |  |
+| 17 | 32% | 57% | Median |
+| 18 | 15% | 25% |  |
+| 19 | 8% | 10% |  |
 | 20 | 2% | 3% |  |
-| 21 | 0.5% | 0.7% |  |
-| 22 | 0.1% | 0.2% |  |
+| 21 | 0.4% | 0.6% |  |
+| 22 | 0.1% | 0.1% |  |
 | 23 | 0% | 0% |  |
 
 ### Les Républicains (EPP)
@@ -799,41 +801,17 @@ Only polls for which at least the sample size has been published are included in
 | 6 | 0% | 100% |  |
 | 7 | 0.1% | 100% |  |
 | 8 | 2% | 99.9% |  |
-| 9 | 10% | 98% |  |
-| 10 | 13% | 87% |  |
-| 11 | 10% | 75% |  |
-| 12 | 10% | 65% |  |
-| 13 | 15% | 55% | Median |
-| 14 | 18% | 41% |  |
-| 15 | 15% | 23% |  |
-| 16 | 5% | 7% |  |
-| 17 | 2% | 2% |  |
+| 9 | 8% | 98% |  |
+| 10 | 11% | 90% |  |
+| 11 | 14% | 79% |  |
+| 12 | 16% | 65% | Median |
+| 13 | 16% | 49% |  |
+| 14 | 15% | 33% |  |
+| 15 | 12% | 18% |  |
+| 16 | 4% | 6% |  |
+| 17 | 1.5% | 2% |  |
 | 18 | 0.1% | 0.1% |  |
 | 19 | 0% | 0% |  |
-
-### Agir, la droite constructive–Union des démocrates et indépendants (RE) – Renaissance–Mouvement démocrate–Horizons (RE)
-
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-agir–udi–r–modem–h.png "Seats Probability Mass Function")
-
-| Number of Seats | Probability | Accumulated | Special Marks |
-|:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0% | 100% | Last Result |
-| 1 | 0% | 100% |  |
-| 2 | 0% | 100% |  |
-| 3 | 0% | 100% |  |
-| 4 | 0% | 100% |  |
-| 5 | 0% | 100% |  |
-| 6 | 0% | 100% |  |
-| 7 | 0.1% | 100% |  |
-| 8 | 3% | 99.9% |  |
-| 9 | 20% | 97% |  |
-| 10 | 21% | 77% |  |
-| 11 | 31% | 56% | Median |
-| 12 | 17% | 25% |  |
-| 13 | 7% | 8% |  |
-| 14 | 1.1% | 1.1% |  |
-| 15 | 0.1% | 0.1% |  |
-| 16 | 0% | 0% |  |
 
 ### Génération·s, le mouvement (S&D) – Parti radical de gauche (S&D) – Parti radical de gauche–La Convention (S&D) – Parti socialiste–Place Publique (S&D)
 
@@ -848,30 +826,39 @@ Only polls for which at least the sample size has been published are included in
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
 | 6 | 0.1% | 100% |  |
-| 7 | 0.9% | 99.9% |  |
-| 8 | 6% | 99.0% |  |
-| 9 | 25% | 93% |  |
-| 10 | 29% | 68% | Median |
-| 11 | 16% | 39% |  |
-| 12 | 17% | 23% |  |
-| 13 | 5% | 6% |  |
-| 14 | 0.7% | 0.9% |  |
+| 7 | 0.7% | 99.9% |  |
+| 8 | 5% | 99.2% |  |
+| 9 | 20% | 94% |  |
+| 10 | 26% | 74% | Median |
+| 11 | 24% | 47% |  |
+| 12 | 18% | 24% |  |
+| 13 | 5% | 5% |  |
+| 14 | 0.7% | 0.8% |  |
 | 15 | 0.1% | 0.1% |  |
 | 16 | 0% | 0% |  |
 
-### Reconquête (ESN)
+### Agir, la droite constructive–Union des démocrates et indépendants (RE) – Renaissance–Mouvement démocrate–Horizons (RE)
 
-![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-rec.png "Seats Probability Mass Function")
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-agir–udi–r–modem–h.png "Seats Probability Mass Function")
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 97% | 100% | Last Result, Median |
-| 1 | 0% | 3% |  |
-| 2 | 0% | 3% |  |
-| 3 | 0% | 3% |  |
-| 4 | 2% | 3% |  |
-| 5 | 0.3% | 0.3% |  |
-| 6 | 0% | 0% |  |
+| 0 | 0% | 100% | Last Result |
+| 1 | 0% | 100% |  |
+| 2 | 0% | 100% |  |
+| 3 | 0% | 100% |  |
+| 4 | 0% | 100% |  |
+| 5 | 0.1% | 100% |  |
+| 6 | 2% | 99.9% |  |
+| 7 | 6% | 98% |  |
+| 8 | 12% | 92% |  |
+| 9 | 18% | 80% |  |
+| 10 | 17% | 62% | Median |
+| 11 | 25% | 45% |  |
+| 12 | 13% | 20% |  |
+| 13 | 6% | 7% |  |
+| 14 | 0.9% | 0.9% |  |
+| 15 | 0% | 0% |  |
 
 ### Alliance Rurale (*) – La France humaniste (*) – Lutte Ouvrière (*) – L’Engagement (*) – Mouvement des gilets jaunes (*) – Résistons! (*) – Union populaire républicaine (*) – Walwari (*)
 
@@ -903,12 +890,26 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.0% | 100% | Last Result, Median |
-| 1 | 0% | 1.0% |  |
-| 2 | 0% | 1.0% |  |
-| 3 | 0% | 1.0% |  |
-| 4 | 0.4% | 1.0% |  |
-| 5 | 0.6% | 0.6% |  |
+| 0 | 99.2% | 100% | Last Result, Median |
+| 1 | 0% | 0.8% |  |
+| 2 | 0% | 0.8% |  |
+| 3 | 0% | 0.8% |  |
+| 4 | 0.3% | 0.8% |  |
+| 5 | 0.5% | 0.5% |  |
+| 6 | 0% | 0% |  |
+
+### Reconquête (ESN)
+
+![Graph with seats probability mass function not yet produced](average-coalitions-seats-pmf-rec.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 98% | 100% | Last Result, Median |
+| 1 | 0% | 2% |  |
+| 2 | 0% | 2% |  |
+| 3 | 0% | 2% |  |
+| 4 | 2% | 2% |  |
+| 5 | 0.3% | 0.3% |  |
 | 6 | 0% | 0% |  |
 
 
@@ -916,5 +917,5 @@ Only polls for which at least the sample size has been published are included in
 
 + **Number of polls included in this average:** 6
 + **Lowest number of simulations done in a poll included in this average:** 0
-+ **Total number of simulations done in the polls included in this average:** 8,388,608
++ **Total number of simulations done in the polls included in this average:** 10,485,760
 + **Error estimate:** 4.07%
