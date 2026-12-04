@@ -10,8 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17.9% | 15.5–19.9% | 14.8–20.5% | 14.3–21.0% | 13.5–22.1% |
-| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 19.1% | N/A | N/A | N/A | N/A |
+| N/A | [Poll Average](average.html) | 18.2% | 15.8–20.1% | 15.0–20.7% | 14.5–21.2% | 13.6–22.2% |
+| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 19.1% | 17.6–20.7% | 17.2–21.2% | 16.9–21.6% | 16.2–22.3% |
 | [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 16.0% | 14.3–17.4% | 13.9–17.9% | 13.6–18.3% | 12.9–19.1% |
 | [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 21.1% | N/A | N/A | N/A | N/A |
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 18.4% | 17.1–19.8% | 16.7–20.2% | 16.4–20.6% | 15.8–21.2% |
@@ -105,16 +105,16 @@ The following table shows the probability mass function per percentage block of 
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0.6% | 100% |  |
-| 13.5–14.5% | 3% | 99.4% |  |
-| 14.5–15.5% | 7% | 97% |  |
-| 15.5–16.5% | 11% | 90% |  |
-| 16.5–17.5% | 18% | 78% |  |
-| 17.5–18.5% | 25% | 60% | Median |
-| 18.5–19.5% | 20% | 35% |  |
-| 19.5–20.5% | 10% | 14% |  |
-| 20.5–21.5% | 3% | 5% |  |
-| 21.5–22.5% | 0.9% | 1.2% |  |
+| 12.5–13.5% | 0.4% | 100% |  |
+| 13.5–14.5% | 2% | 99.5% |  |
+| 14.5–15.5% | 6% | 97% |  |
+| 15.5–16.5% | 9% | 92% |  |
+| 16.5–17.5% | 16% | 82% |  |
+| 17.5–18.5% | 25% | 66% | Median |
+| 18.5–19.5% | 23% | 41% |  |
+| 19.5–20.5% | 13% | 19% |  |
+| 20.5–21.5% | 5% | 6% |  |
+| 21.5–22.5% | 1.2% | 1.4% |  |
 | 22.5–23.5% | 0.2% | 0.2% |  |
 | 23.5–24.5% | 0% | 0% |  |
 
@@ -127,8 +127,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17 | 14–19 | 14–19 | 13–20 | 12–21 |
-| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
+| N/A | [Poll Average](average.html) | 17 | 14–19 | 14–19 | 14–20 | 12–21 |
+| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 17 | 16–18 | 16–19 | 16–19 | 15–20 |
 | [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 14 | 13–16 | 13–17 | 12–17 | 12–18 |
 | [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 17 | 15–19 | 15–19 | 15–20 | 14–20 |
@@ -223,17 +223,17 @@ The following table shows the probability mass function per seat for the [poll a
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.7% | 100% |  |
-| 13 | 2% | 99.3% |  |
-| 14 | 15% | 97% |  |
-| 15 | 15% | 82% |  |
-| 16 | 17% | 67% |  |
-| 17 | 25% | 51% | Median |
-| 18 | 15% | 26% |  |
-| 19 | 8% | 11% |  |
+| 12 | 0.5% | 100% |  |
+| 13 | 2% | 99.4% |  |
+| 14 | 12% | 98% |  |
+| 15 | 12% | 86% |  |
+| 16 | 16% | 74% |  |
+| 17 | 32% | 57% | Median |
+| 18 | 15% | 25% |  |
+| 19 | 8% | 10% |  |
 | 20 | 2% | 3% |  |
-| 21 | 0.5% | 0.7% |  |
-| 22 | 0.1% | 0.2% |  |
+| 21 | 0.4% | 0.6% |  |
+| 22 | 0.1% | 0.1% |  |
 | 23 | 0% | 0% |  |
 
 
