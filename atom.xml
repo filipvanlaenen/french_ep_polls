@@ -6,7 +6,15 @@
   </author>
   <id>https://filipvanlaenen.github.io/french_ep_polls</id>
   <title>All Registered Polls for the European Parliament</title>
-  <updated>2026-12-05T11:16:57.450606+01:00</updated>
+  <updated>2026-12-05T18:20:17.381669+01:00</updated>
+  <entry>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Parti socialiste–Place Publique (S&amp;D): 8.4–11.8%, 7–11 seats</li><li>Lutte Ouvrière (*): 0.6–1.8%, 0 seats</li><li>Les Républicains (EPP): 18.4–23.0%, 17–21 seats</li><li>Reconquête (ESN): 3.4–5.8%, 0–5 seats</li><li>La France insoumise (GUE/NGL): 15.3–19.6%, 14–18 seats</li><li>Les Écologistes – Europe Écologie Les Verts (Greens/EFA): 0.3–1.2%, 0 seats</li><li>Renaissance–Mouvement démocrate–Horizons (RE): 7.3–10.5%, 6–9 seats</li><li>Debout la France (ECR): 0.6–1.8%, 0 seats</li><li>Parti communiste français (GUE/NGL): 0.9–2.3%, 0 seats</li><li>Rassemblement national (PfE): 29.2–34.5%, 26–32 seats</li><li>La France humaniste (*): 1.4–3.0%, 0 seats</li></ul></div></content>
+    <id>https://filipvanlaenen.github.io/french_ep_polls/2026-12-03-HarrisInteractive.html</id>
+    <link href="https://filipvanlaenen.github.io/french_ep_polls/2026-12-03-HarrisInteractive.html"/>
+    <title>Opinion Poll by Harris Interactive for L’Express, M6 and RTL, 2–3 December 2026</title>
+    <updated>2026-12-05T18:20:17.381669+01:00</updated>
+    <dc:date>2026-12-05T18:20:17.381669+01:00</dc:date>
+  </entry>
   <entry>
     <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Parti socialiste–Place Publique (S&amp;D): 10.5–14.5%, 10–13 seats</li><li>Lutte Ouvrière (*): 0.5–1.7%, 0 seats</li><li>Les Républicains (EPP): 11.5–15.5%, 10–14 seats</li><li>Reconquête (ESN): 2.3–4.4%, 0 seats</li><li>La France insoumise (GUE/NGL): 16.9–21.6%, 16–19 seats</li><li>Renaissance–Mouvement démocrate–Horizons (RE): 6.9–10.2%, 6–9 seats</li><li>Les Écologistes – Europe Écologie Les Verts (Greens/EFA): 0.4–1.6%, 0 seats</li><li>Debout la France (ECR): 1.6–3.5%, 0 seats</li><li>Parti communiste français (GUE/NGL): 1.9–3.8%, 0 seats</li><li>Rassemblement national (PfE): 32.9–38.6%, 31–36 seats</li><li>La France humaniste (*): 0.4–1.6%, 0 seats</li></ul></div></content>
     <id>https://filipvanlaenen.github.io/french_ep_polls/2026-11-30-Ifop–Fiducial.html</id>
@@ -19,7 +27,7 @@
     <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><ul><li>Parti socialiste–Place Publique (S&amp;D): 9.0–13.0%, 8–12 seats</li><li>Lutte Ouvrière (*): 0.5–1.9%, 0 seats</li><li>Les Républicains (EPP): 13.6–18.3%, 12–17 seats</li><li>Reconquête (ESN): 2.0–4.3%, 0 seats</li><li>La France insoumise (GUE/NGL): 13.6–18.3%, 12–17 seats</li><li>Les Écologistes – Europe Écologie Les Verts (Greens/EFA): 0.5–1.9%, 0 seats</li><li>Renaissance–Mouvement démocrate–Horizons (RE): 9.9–14.1%, 9–13 seats</li><li>Rassemblement national (PfE): 29.7–35.8%, 28–34 seats</li><li>Parti communiste français (GUE/NGL): 1.2–3.1%, 0 seats</li><li>Debout la France (ECR): 1.2–3.1%, 0 seats</li><li>La France humaniste (*): 1.2–3.1%, 0 seats</li></ul></div></content>
     <id>https://filipvanlaenen.github.io/french_ep_polls/2026-11-26-OpinionWay.html</id>
     <link href="https://filipvanlaenen.github.io/french_ep_polls/2026-11-26-OpinionWay.html"/>
-    <title>Opinion Poll by OpinionWay for RCF Notre Dame and La Vie, 25–26 November 2026</title>
+    <title>Opinion Poll by OpinionWay for CNews, 25–26 November 2026</title>
     <updated>2026-11-27T08:44:18.981741+01:00</updated>
     <dc:date>2026-11-27T08:44:18.981741+01:00</dc:date>
   </entry>
@@ -495,5 +503,5 @@
     <updated>2025-12-10T19:20:07.955574+01:00</updated>
     <dc:date>2025-12-10T19:20:07.955574+01:00</dc:date>
   </entry>
-  <dc:date>2026-12-05T11:16:57.450606+01:00</dc:date>
+  <dc:date>2026-12-05T18:20:17.381669+01:00</dc:date>
 </feed>
