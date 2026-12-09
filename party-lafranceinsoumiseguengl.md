@@ -10,14 +10,14 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 18.0% | 16.6–21.1% | 16.2–21.7% | 15.9–22.2% | 15.1–23.1% |
+| N/A | [Poll Average](average.html) | 18.4% | 16.0–21.5% | 15.3–22.1% | 14.8–22.6% | 13.9–23.6% |
 | [2–3 December 2026](2026-12-03-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 20.4% | 18.9–22.0% | 18.5–22.5% | 18.1–22.9% | 17.4–23.7% |
 | [26 November–3 December 2026](2026-12-03-Ipsos.html) | Ipsos <br> CEVIPOF, Fondation Jean Jaurès, Institut Montaigne and Le Monde | 17.5% | 16.7–18.3% | 16.5–18.5% | 16.3–18.7% | 16.0–19.1% |
 | [2–3 December 2026](2026-12-03-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 17.4% | 16.0–18.9% | 15.7–19.3% | 15.3–19.7% | 14.7–20.4% |
-| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 19.1% | N/A | N/A | N/A | N/A |
-| [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 16.0% | N/A | N/A | N/A | N/A |
-| [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 21.1% | N/A | N/A | N/A | N/A |
-| [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 18.4% | N/A | N/A | N/A | N/A |
+| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 19.1% | 17.6–20.7% | 17.2–21.1% | 16.8–21.5% | 16.2–22.3% |
+| [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 16.0% | 14.6–17.5% | 14.2–18.0% | 13.9–18.4% | 13.2–19.1% |
+| [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 21.1% | 19.7–22.7% | 19.3–23.2% | 18.9–23.5% | 18.3–24.3% |
+| [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 18.4% | 17.1–19.8% | 16.7–20.2% | 16.4–20.6% | 15.8–21.2% |
 | [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost | 19.0% | N/A | N/A | N/A | N/A |
 | [13–16 November 2026](2026-11-16-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 19.1% | N/A | N/A | N/A | N/A |
 | [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 17.9% | N/A | N/A | N/A | N/A |
@@ -108,19 +108,20 @@ The following table shows the probability mass function per percentage block of 
 | 9.5–10.5% | 0% | 100% |  |
 | 10.5–11.5% | 0% | 100% |  |
 | 11.5–12.5% | 0% | 100% |  |
-| 12.5–13.5% | 0% | 100% |  |
-| 13.5–14.5% | 0.1% | 100% |  |
-| 14.5–15.5% | 1.2% | 99.9% |  |
-| 15.5–16.5% | 8% | 98.7% |  |
-| 16.5–17.5% | 27% | 91% |  |
-| 17.5–18.5% | 26% | 64% | Median |
-| 18.5–19.5% | 12% | 38% |  |
-| 19.5–20.5% | 11% | 26% |  |
-| 20.5–21.5% | 9% | 15% |  |
-| 21.5–22.5% | 5% | 6% |  |
-| 22.5–23.5% | 1.2% | 1.4% |  |
-| 23.5–24.5% | 0.2% | 0.2% |  |
-| 24.5–25.5% | 0% | 0% |  |
+| 12.5–13.5% | 0.2% | 100% |  |
+| 13.5–14.5% | 1.4% | 99.8% |  |
+| 14.5–15.5% | 5% | 98% |  |
+| 15.5–16.5% | 10% | 94% |  |
+| 16.5–17.5% | 19% | 84% |  |
+| 17.5–18.5% | 18% | 66% | Median |
+| 18.5–19.5% | 13% | 47% |  |
+| 19.5–20.5% | 13% | 34% |  |
+| 20.5–21.5% | 12% | 21% |  |
+| 21.5–22.5% | 7% | 10% |  |
+| 22.5–23.5% | 2% | 3% |  |
+| 23.5–24.5% | 0.5% | 0.5% |  |
+| 24.5–25.5% | 0.1% | 0.1% |  |
+| 25.5–26.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -131,14 +132,14 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17 | 16–20 | 16–20 | 16–21 | 14–21 |
+| N/A | [Poll Average](average.html) | 18 | 16–20 | 15–21 | 15–22 | 13–23 |
 | [2–3 December 2026](2026-12-03-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 19 | 17–20 | 17–21 | 16–21 | 16–22 |
 | [26 November–3 December 2026](2026-12-03-Ipsos.html) | Ipsos <br> CEVIPOF, Fondation Jean Jaurès, Institut Montaigne and Le Monde | 17 | 17–18 | 16–18 | 16–18 | 16–19 |
-| [2–3 December 2026](2026-12-03-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 17 | 16–18 | 15–18 | 14–19 | 14–20 |
-| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
-| [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie |  |  |  |  |  |
-| [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
-| [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL |  |  |  |  |  |
+| [2–3 December 2026](2026-12-03-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 17 | 15–18 | 15–18 | 14–18 | 14–19 |
+| [27–30 November 2026](2026-11-30-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 18 | 17–19 | 16–20 | 16–20 | 15–21 |
+| [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 16 | 15–17 | 14–17 | 13–18 | 13–19 |
+| [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 20 | 19–22 | 19–22 | 18–23 | 18–23 |
+| [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 18 | 16–19 | 16–20 | 16–20 | 15–22 |
 | [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost |  |  |  |  |  |
 | [13–16 November 2026](2026-11-16-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
 | [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche |  |  |  |  |  |
@@ -231,17 +232,17 @@ The following table shows the probability mass function per seat for the [poll a
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
 | 12 | 0% | 100% |  |
-| 13 | 0% | 100% |  |
-| 14 | 0.9% | 99.9% |  |
-| 15 | 1.5% | 99.0% |  |
-| 16 | 13% | 98% |  |
-| 17 | 35% | 84% | Median |
-| 18 | 29% | 49% |  |
-| 19 | 9% | 20% |  |
-| 20 | 8% | 11% |  |
-| 21 | 2% | 3% |  |
-| 22 | 0.3% | 0.4% |  |
-| 23 | 0.1% | 0.1% |  |
+| 13 | 0.5% | 100% |  |
+| 14 | 2% | 99.4% |  |
+| 15 | 7% | 98% |  |
+| 16 | 16% | 90% |  |
+| 17 | 22% | 74% |  |
+| 18 | 22% | 52% | Median |
+| 19 | 7% | 30% |  |
+| 20 | 15% | 23% |  |
+| 21 | 5% | 8% |  |
+| 22 | 2% | 3% |  |
+| 23 | 0.5% | 0.5% |  |
 | 24 | 0% | 0% |  |
 
 

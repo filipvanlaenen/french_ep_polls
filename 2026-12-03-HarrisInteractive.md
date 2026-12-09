@@ -35,13 +35,13 @@
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0 | 32 | 29–33 |28–34 |28–34 |27–35 |
-| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0 | 17 | 16–18 |15–18 |14–19 |14–20 |
-| <a href="#nouvelle-énergie-(*)">Nouvelle Énergie (*)</a> | 0 | 15 | 14–17 |14–18 |13–18 |13–20 |
-| <a href="#parti-socialiste–place-publique-(s&d)">Parti socialiste–Place Publique (S&D)</a> | 0 | 9 | 8–11 |8–11 |7–11 |7–12 |
-| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0 | 8 | 6–9 |6–9 |6–9 |6–10 |
-| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0 | 0 | 0–4 |0–5 |0–5 |0–5 |
-| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0 | 0 | 0 |0 |0 |0–5 |
+| <a href="#rassemblement-national-(pfe)">Rassemblement national (PfE)</a> | 0 | 31 | 29–32 |28–33 |28–33 |26–34 |
+| <a href="#la-france-insoumise-(gue/ngl)">La France insoumise (GUE/NGL)</a> | 0 | 17 | 15–18 |15–18 |14–18 |14–19 |
+| <a href="#nouvelle-énergie-(*)">Nouvelle Énergie (*)</a> | 0 | 16 | 14–17 |14–17 |14–18 |13–18 |
+| <a href="#parti-socialiste–place-publique-(s&d)">Parti socialiste–Place Publique (S&D)</a> | 0 | 9 | 8–10 |8–11 |7–11 |7–11 |
+| <a href="#renaissance–mouvement-démocrate–horizons-(re)">Renaissance–Mouvement démocrate–Horizons (RE)</a> | 0 | 8 | 7–9 |6–9 |6–9 |6–10 |
+| <a href="#reconquête-(esn)">Reconquête (ESN)</a> | 0 | 0 | 0–5 |0–5 |0–5 |0–5 |
+| <a href="#les-républicains-(epp)">Les Républicains (EPP)</a> | 0 | 0 | 0 |0 |0–5 |0–5 |
 | <a href="#la-france-humaniste-(*)">La France humaniste (*)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#parti-communiste-français-(gue/ngl)">Parti communiste français (GUE/NGL)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#lutte-ouvrière-(*)">Lutte Ouvrière (*)</a> | 0 | 0 | 0 |0 |0 |0 |
@@ -81,17 +81,17 @@
 | 22 | 0% | 100% |  |
 | 23 | 0% | 100% |  |
 | 24 | 0% | 100% |  |
-| 25 | 0.1% | 100% |  |
-| 26 | 0.4% | 99.9% |  |
-| 27 | 1.5% | 99.5% |  |
-| 28 | 7% | 98% |  |
-| 29 | 8% | 91% |  |
-| 30 | 14% | 83% |  |
-| 31 | 17% | 69% |  |
-| 32 | 35% | 52% | Median |
-| 33 | 12% | 17% |  |
-| 34 | 5% | 6% |  |
-| 35 | 0.8% | 0.8% |  |
+| 25 | 0% | 100% |  |
+| 26 | 0.6% | 100% |  |
+| 27 | 0.8% | 99.4% |  |
+| 28 | 5% | 98.6% |  |
+| 29 | 16% | 94% |  |
+| 30 | 27% | 77% |  |
+| 31 | 23% | 51% | Median |
+| 32 | 21% | 28% |  |
+| 33 | 5% | 7% |  |
+| 34 | 2% | 2% |  |
+| 35 | 0.3% | 0.3% |  |
 | 36 | 0% | 0% |  |
 
 ### La France insoumise (GUE/NGL)
@@ -115,14 +115,14 @@
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
 | 12 | 0% | 100% |  |
-| 13 | 0.1% | 100% |  |
-| 14 | 3% | 99.8% |  |
-| 15 | 4% | 97% |  |
-| 16 | 27% | 93% |  |
-| 17 | 27% | 66% | Median |
-| 18 | 37% | 39% |  |
-| 19 | 2% | 3% |  |
-| 20 | 0.5% | 0.5% |  |
+| 13 | 0.2% | 100% |  |
+| 14 | 3% | 99.7% |  |
+| 15 | 18% | 97% |  |
+| 16 | 26% | 79% |  |
+| 17 | 27% | 53% | Median |
+| 18 | 25% | 27% |  |
+| 19 | 2% | 2% |  |
+| 20 | 0.3% | 0.3% |  |
 | 21 | 0% | 0% |  |
 
 ### Nouvelle Énergie (*)
@@ -145,15 +145,15 @@
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
-| 12 | 0.2% | 100% |  |
-| 13 | 4% | 99.8% |  |
-| 14 | 25% | 96% |  |
-| 15 | 42% | 72% | Median |
-| 16 | 5% | 29% |  |
-| 17 | 16% | 24% |  |
-| 18 | 7% | 8% |  |
-| 19 | 0.1% | 0.7% |  |
-| 20 | 0.6% | 0.6% |  |
+| 12 | 0.1% | 100% |  |
+| 13 | 2% | 99.9% |  |
+| 14 | 19% | 98% |  |
+| 15 | 29% | 80% |  |
+| 16 | 19% | 51% | Median |
+| 17 | 28% | 32% |  |
+| 18 | 3% | 3% |  |
+| 19 | 0.1% | 0.3% |  |
+| 20 | 0.2% | 0.2% |  |
 | 21 | 0% | 0% |  |
 
 ### Parti socialiste–Place Publique (S&D)
@@ -170,15 +170,14 @@
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 0% | 100% |  |
-| 6 | 0.1% | 100% |  |
-| 7 | 4% | 99.9% |  |
-| 8 | 16% | 96% |  |
-| 9 | 45% | 80% | Median |
-| 10 | 24% | 35% |  |
-| 11 | 10% | 11% |  |
-| 12 | 0.7% | 0.7% |  |
-| 13 | 0.1% | 0.1% |  |
-| 14 | 0% | 0% |  |
+| 6 | 0% | 100% |  |
+| 7 | 3% | 100% |  |
+| 8 | 23% | 97% |  |
+| 9 | 42% | 73% | Median |
+| 10 | 22% | 32% |  |
+| 11 | 9% | 9% |  |
+| 12 | 0.3% | 0.3% |  |
+| 13 | 0% | 0% |  |
 
 ### Renaissance–Mouvement démocrate–Horizons (RE)
 
@@ -193,13 +192,13 @@
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
-| 5 | 0.1% | 100% |  |
-| 6 | 11% | 99.9% |  |
-| 7 | 35% | 89% |  |
-| 8 | 24% | 53% | Median |
-| 9 | 28% | 29% |  |
-| 10 | 1.1% | 1.4% |  |
-| 11 | 0.3% | 0.3% |  |
+| 5 | 0% | 100% |  |
+| 6 | 6% | 100% |  |
+| 7 | 19% | 94% |  |
+| 8 | 39% | 75% | Median |
+| 9 | 34% | 36% |  |
+| 10 | 2% | 2% |  |
+| 11 | 0.2% | 0.2% |  |
 | 12 | 0% | 0% |  |
 
 ### Reconquête (ESN)
@@ -210,13 +209,13 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 88% | 100% | Last Result, Median |
-| 1 | 0% | 12% |  |
-| 2 | 0% | 12% |  |
-| 3 | 0% | 12% |  |
-| 4 | 6% | 12% |  |
-| 5 | 5% | 5% |  |
-| 6 | 0.1% | 0.1% |  |
+| 0 | 83% | 100% | Last Result, Median |
+| 1 | 0% | 17% |  |
+| 2 | 0% | 17% |  |
+| 3 | 0% | 17% |  |
+| 4 | 6% | 17% |  |
+| 5 | 11% | 12% |  |
+| 6 | 0.2% | 0.2% |  |
 | 7 | 0% | 0% |  |
 
 ### Les Républicains (EPP)
@@ -227,14 +226,13 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 98% | 100% | Last Result, Median |
-| 1 | 0% | 2% |  |
-| 2 | 0% | 2% |  |
-| 3 | 0% | 2% |  |
-| 4 | 0.6% | 2% |  |
-| 5 | 1.2% | 1.3% |  |
-| 6 | 0.1% | 0.1% |  |
-| 7 | 0% | 0% |  |
+| 0 | 96% | 100% | Last Result, Median |
+| 1 | 0% | 4% |  |
+| 2 | 0% | 4% |  |
+| 3 | 0% | 4% |  |
+| 4 | 0.5% | 4% |  |
+| 5 | 4% | 4% |  |
+| 6 | 0% | 0% |  |
 
 ### La France humaniste (*)
 
@@ -295,10 +293,10 @@
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Rassemblement national (PfE) | 0 | 32 | 0% | 29–33 | 28–34 | 28–34 | 27–35 |
-| Reconquête (ESN) | 0 | 0 | 0% | 0–4 | 0–5 | 0–5 | 0–5 |
+| Rassemblement national (PfE) | 0 | 31 | 0% | 29–32 | 28–33 | 28–33 | 26–34 |
+| Les Républicains (EPP) | 0 | 0 | 0% | 0 | 0 | 0–5 | 0–5 |
+| Reconquête (ESN) | 0 | 0 | 0% | 0–5 | 0–5 | 0–5 | 0–5 |
 | Debout la France (ECR) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
-| Les Républicains (EPP) | 0 | 0 | 0% | 0 | 0 | 0 | 0–5 |
 
 ### Rassemblement national (PfE)
 
@@ -331,18 +329,32 @@
 | 22 | 0% | 100% |  |
 | 23 | 0% | 100% |  |
 | 24 | 0% | 100% |  |
-| 25 | 0.1% | 100% |  |
-| 26 | 0.4% | 99.9% |  |
-| 27 | 1.5% | 99.5% |  |
-| 28 | 7% | 98% |  |
-| 29 | 8% | 91% |  |
-| 30 | 14% | 83% |  |
-| 31 | 17% | 69% |  |
-| 32 | 35% | 52% | Median |
-| 33 | 12% | 17% |  |
-| 34 | 5% | 6% |  |
-| 35 | 0.8% | 0.8% |  |
+| 25 | 0% | 100% |  |
+| 26 | 0.6% | 100% |  |
+| 27 | 0.8% | 99.4% |  |
+| 28 | 5% | 98.6% |  |
+| 29 | 16% | 94% |  |
+| 30 | 27% | 77% |  |
+| 31 | 23% | 51% | Median |
+| 32 | 21% | 28% |  |
+| 33 | 5% | 7% |  |
+| 34 | 2% | 2% |  |
+| 35 | 0.3% | 0.3% |  |
 | 36 | 0% | 0% |  |
+
+### Les Républicains (EPP)
+
+![Graph with seats probability mass function not yet produced](2026-12-03-HarrisInteractive-coalitions-seats-pmf-lr.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 96% | 100% | Last Result, Median |
+| 1 | 0% | 4% |  |
+| 2 | 0% | 4% |  |
+| 3 | 0% | 4% |  |
+| 4 | 0.5% | 4% |  |
+| 5 | 4% | 4% |  |
+| 6 | 0% | 0% |  |
 
 ### Reconquête (ESN)
 
@@ -350,13 +362,13 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 88% | 100% | Last Result, Median |
-| 1 | 0% | 12% |  |
-| 2 | 0% | 12% |  |
-| 3 | 0% | 12% |  |
-| 4 | 6% | 12% |  |
-| 5 | 5% | 5% |  |
-| 6 | 0.1% | 0.1% |  |
+| 0 | 83% | 100% | Last Result, Median |
+| 1 | 0% | 17% |  |
+| 2 | 0% | 17% |  |
+| 3 | 0% | 17% |  |
+| 4 | 6% | 17% |  |
+| 5 | 11% | 12% |  |
+| 6 | 0.2% | 0.2% |  |
 | 7 | 0% | 0% |  |
 
 ### Debout la France (ECR)
@@ -366,21 +378,6 @@
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 100% | 100% | Last Result, Median |
-
-### Les Républicains (EPP)
-
-![Graph with seats probability mass function not yet produced](2026-12-03-HarrisInteractive-coalitions-seats-pmf-lr.png "Seats Probability Mass Function")
-
-| Number of Seats | Probability | Accumulated | Special Marks |
-|:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 98% | 100% | Last Result, Median |
-| 1 | 0% | 2% |  |
-| 2 | 0% | 2% |  |
-| 3 | 0% | 2% |  |
-| 4 | 0.6% | 2% |  |
-| 5 | 1.2% | 1.3% |  |
-| 6 | 0.1% | 0.1% |  |
-| 7 | 0% | 0% |  |
 
 
 ## Technical Information
@@ -394,6 +391,6 @@
 ### Calculations
 
 + **Sample size:** 1185
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 2.03%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 2.30%
 
