@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 1.8% | 0.6–3.0% | 0.5–3.2% | 0.4–3.3% | 0.3–3.6% |
+| N/A | [Poll Average](average.html) | 2.1% | 0.7–3.5% | 0.5–4.0% | 0.4–4.4% | 0.3–5.2% |
 | [2–3 December 2026](2026-12-03-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 1.7% | 1.3–2.3% | 1.2–2.5% | 1.1–2.7% | 0.9–3.0% |
 | [26 November–3 December 2026](2026-12-03-Ipsos.html) | Ipsos <br> CEVIPOF, Fondation Jean Jaurès, Institut Montaigne and Le Monde | 3.0% | 2.7–3.4% | 2.6–3.5% | 2.5–3.6% | 2.4–3.8% |
 | [2–3 December 2026](2026-12-03-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 0.6% | 0.4–1.0% | 0.3–1.1% | 0.3–1.2% | 0.2–1.4% |
@@ -18,9 +18,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 2.0% | 1.5–2.7% | 1.4–2.8% | 1.3–3.0% | 1.1–3.4% |
 | [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 2.3% | 1.8–3.0% | 1.7–3.1% | 1.6–3.3% | 1.4–3.6% |
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 1.2% | 0.9–1.7% | 0.9–1.9% | 0.8–2.0% | 0.7–2.3% |
-| [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost | 3.7% | N/A | N/A | N/A | N/A |
+| [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost | 3.7% | 3.0–4.8% | 2.8–5.1% | 2.6–5.4% | 2.3–5.9% |
 | [13–16 November 2026](2026-11-16-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 2.4% | N/A | N/A | N/A | N/A |
-| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 2.1% | N/A | N/A | N/A | N/A |
+| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 2.1% | 1.7–2.7% | 1.6–2.8% | 1.5–3.0% | 1.3–3.3% |
 | [10–12 November 2026](2026-11-12-OpinionWay.html) | OpinionWay <br> CNews | 3.0% | N/A | N/A | N/A | N/A |
 | [9–10 November 2026](2026-11-10-OpinionWay.html) | OpinionWay <br> Les Echos and Radio Classique | 3.0% | N/A | N/A | N/A | N/A |
 | [9–10 November 2026](2026-11-10-Cluster17.html) | Cluster17 <br> Politico | 1.4% | N/A | N/A | N/A | N/A |
@@ -95,12 +95,14 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 7% | 100% | Last Result |
-| 0.5–1.5% | 33% | 93% |  |
-| 1.5–2.5% | 36% | 60% | Median |
-| 2.5–3.5% | 24% | 25% |  |
-| 3.5–4.5% | 0.7% | 0.7% |  |
-| 4.5–5.5% | 0% | 0% |  |
+| 0.0–0.5% | 5% | 100% | Last Result |
+| 0.5–1.5% | 25% | 95% |  |
+| 1.5–2.5% | 37% | 70% | Median |
+| 2.5–3.5% | 24% | 33% |  |
+| 3.5–4.5% | 7% | 9% |  |
+| 4.5–5.5% | 2% | 2% |  |
+| 5.5–6.5% | 0.2% | 0.2% |  |
+| 6.5–7.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -111,7 +113,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0–5 |
 | [2–3 December 2026](2026-12-03-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 0 | 0 | 0 | 0 | 0 |
 | [26 November–3 December 2026](2026-12-03-Ipsos.html) | Ipsos <br> CEVIPOF, Fondation Jean Jaurès, Institut Montaigne and Le Monde | 0 | 0 | 0 | 0 | 0 |
 | [2–3 December 2026](2026-12-03-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 0 | 0 | 0 | 0 | 0 |
@@ -119,9 +121,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [25–26 November 2026](2026-11-26-OpinionWay.html) | OpinionWay <br> RCF Notre Dame and La Vie | 0 | 0 | 0 | 0 | 0 |
 | [24–26 November 2026](2026-11-26-Cluster17.html) | Cluster17 <br> Politico | 0 | 0 | 0 | 0 | 0 |
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 0 | 0 | 0 | 0 | 0 |
-| [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost |  |  |  |  |  |
+| [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost | 0 | 0–5 | 0–5 | 0–5 | 0–5 |
 | [13–16 November 2026](2026-11-16-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
-| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche |  |  |  |  |  |
+| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 0 | 0 | 0 | 0 | 0 |
 | [10–12 November 2026](2026-11-12-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
 | [9–10 November 2026](2026-11-10-OpinionWay.html) | OpinionWay <br> Les Echos and Radio Classique |  |  |  |  |  |
 | [9–10 November 2026](2026-11-10-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
@@ -198,6 +200,12 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 100% | 100% | Last Result, Median |
+| 0 | 98.5% | 100% | Last Result, Median |
+| 1 | 0% | 1.5% |  |
+| 2 | 0% | 1.5% |  |
+| 3 | 0% | 1.5% |  |
+| 4 | 0% | 1.5% |  |
+| 5 | 1.4% | 1.4% |  |
+| 6 | 0% | 0% |  |
 
 
