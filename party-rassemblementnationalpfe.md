@@ -28,7 +28,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [2–4 November 2026](2026-11-04-Ifop–Fiducial.html) | Ifop–Fiducial <br> Sud Radio | 37.4% | N/A | N/A | N/A | N/A |
 | [27–29 October 2026](2026-10-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI | 35.8% | N/A | N/A | N/A | N/A |
 | [21–22 October 2026](2026-10-22-OpinionWay.html) | OpinionWay <br> CNews | 35.8% | N/A | N/A | N/A | N/A |
-| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 33.1% | N/A | N/A | N/A | N/A |
+| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 33.1% | 31.2–34.9% | 30.7–35.5% | 30.3–35.9% | 29.4–36.9% |
 | [19–22 October 2026](2026-10-22-Cluster17.html) | Cluster17 <br> Politico | 32.3% | N/A | N/A | N/A | N/A |
 | [19–21 October 2026](2026-10-21-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 34.0% | N/A | N/A | N/A | N/A |
 | [17–19 October 2026](2026-10-19-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 36.2% | N/A | N/A | N/A | N/A |
@@ -38,7 +38,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [13–14 October 2026](2026-10-14-OpinionWay.html) | OpinionWay <br> CNews | 34.9% | N/A | N/A | N/A | N/A |
 | [12–14 October 2026](2026-10-14-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI and Sud Radio | 34.1% | N/A | N/A | N/A | N/A |
 | [5–8 October 2026](2026-10-08-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 36.1% | N/A | N/A | N/A | N/A |
-| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 37.1% | N/A | N/A | N/A | N/A |
+| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 37.1% | 36.2–38.1% | 35.9–38.3% | 35.7–38.6% | 35.2–39.0% |
 | [25–29 September 2026](2026-09-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 33.8% | N/A | N/A | N/A | N/A |
 | [22–24 September 2026](2026-09-24-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 35.3% | N/A | N/A | N/A | N/A |
 | [17–21 September 2026](2026-09-21-YouGov.html) | YouGov <br> Le HuffPost | 34.4% | N/A | N/A | N/A | N/A |
@@ -157,7 +157,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [18–19 November 2026](2026-11-19-HarrisInteractive.html) | Harris Interactive <br> L’Express, M6 and RTL | 30 | 28–32 | 28–32 | 27–32 | 25–34 |
 | [12–17 November 2026](2026-11-17-YouGov.html) | YouGov <br> Le HuffPost | 32 | 30–34 | 29–35 | 29–35 | 27–38 |
 | [13–16 November 2026](2026-11-16-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
-| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 31 | 30–34 | 30–34 | 30–35 | 28–36 |
+| [12–13 November 2026](2026-11-13-ELABE.html) | ELABE <br> BFMTV and La Tribune Dimanche | 31 | 30–34 | 30–34 | 29–35 | 28–36 |
 | [10–12 November 2026](2026-11-12-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
 | [9–10 November 2026](2026-11-10-OpinionWay.html) | OpinionWay <br> Les Echos and Radio Classique |  |  |  |  |  |
 | [9–10 November 2026](2026-11-10-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
@@ -165,7 +165,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [2–4 November 2026](2026-11-04-Ifop–Fiducial.html) | Ifop–Fiducial <br> Sud Radio |  |  |  |  |  |
 | [27–29 October 2026](2026-10-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI |  |  |  |  |  |
 | [21–22 October 2026](2026-10-22-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
-| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien |  |  |  |  |  |
+| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 32 | 30–33 | 29–34 | 29–35 | 28–35 |
 | [19–22 October 2026](2026-10-22-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
 | [19–21 October 2026](2026-10-21-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
 | [17–19 October 2026](2026-10-19-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
@@ -175,7 +175,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [13–14 October 2026](2026-10-14-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
 | [12–14 October 2026](2026-10-14-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI and Sud Radio |  |  |  |  |  |
 | [5–8 October 2026](2026-10-08-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
-| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat |  |  |  |  |  |
+| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 35 | 33–35 | 33–35 | 33–35 | 33–36 |
 | [25–29 September 2026](2026-09-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
 | [22–24 September 2026](2026-09-24-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
 | [17–21 September 2026](2026-09-21-YouGov.html) | YouGov <br> Le HuffPost |  |  |  |  |  |
@@ -264,8 +264,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 27 | 1.3% | 99.9% |  |
 | 28 | 2% | 98.6% |  |
 | 29 | 8% | 96% |  |
-| 30 | 24% | 88% |  |
-| 31 | 20% | 64% | Median |
+| 30 | 22% | 88% |  |
+| 31 | 21% | 66% | Median |
 | 32 | 13% | 44% |  |
 | 33 | 13% | 31% |  |
 | 34 | 8% | 18% |  |

@@ -28,7 +28,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [2–4 November 2026](2026-11-04-Ifop–Fiducial.html) | Ifop–Fiducial <br> Sud Radio | 0.8% | N/A | N/A | N/A | N/A |
 | [27–29 October 2026](2026-10-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI | 0.6% | N/A | N/A | N/A | N/A |
 | [21–22 October 2026](2026-10-22-OpinionWay.html) | OpinionWay <br> CNews | 0.2% | N/A | N/A | N/A | N/A |
-| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 0.5% | N/A | N/A | N/A | N/A |
+| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 0.5% | 0.3–0.9% | 0.2–1.0% | 0.2–1.1% | 0.1–1.3% |
 | [19–22 October 2026](2026-10-22-Cluster17.html) | Cluster17 <br> Politico | 0.5% | N/A | N/A | N/A | N/A |
 | [19–21 October 2026](2026-10-21-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 1.0% | N/A | N/A | N/A | N/A |
 | [17–19 October 2026](2026-10-19-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 0.5% | N/A | N/A | N/A | N/A |
@@ -38,7 +38,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [13–14 October 2026](2026-10-14-OpinionWay.html) | OpinionWay <br> CNews | 1.0% | N/A | N/A | N/A | N/A |
 | [12–14 October 2026](2026-10-14-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI and Sud Radio | 0.3% | N/A | N/A | N/A | N/A |
 | [5–8 October 2026](2026-10-08-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 1.0% | N/A | N/A | N/A | N/A |
-| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 0.6% | N/A | N/A | N/A | N/A |
+| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 0.6% | 0.4–0.7% | 0.4–0.8% | 0.4–0.8% | 0.3–0.9% |
 | [25–29 September 2026](2026-09-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio | 0.7% | N/A | N/A | N/A | N/A |
 | [22–24 September 2026](2026-09-24-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL | 1.0% | N/A | N/A | N/A | N/A |
 | [17–21 September 2026](2026-09-21-YouGov.html) | YouGov <br> Le HuffPost | 1.0% | N/A | N/A | N/A | N/A |
@@ -128,7 +128,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [2–4 November 2026](2026-11-04-Ifop–Fiducial.html) | Ifop–Fiducial <br> Sud Radio |  |  |  |  |  |
 | [27–29 October 2026](2026-10-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI |  |  |  |  |  |
 | [21–22 October 2026](2026-10-22-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
-| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien |  |  |  |  |  |
+| [21–22 October 2026](2026-10-22-Ipsos.html) | Ipsos <br> Le Parisien | 0 | 0 | 0 | 0 | 0 |
 | [19–22 October 2026](2026-10-22-Cluster17.html) | Cluster17 <br> Politico |  |  |  |  |  |
 | [19–21 October 2026](2026-10-21-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
 | [17–19 October 2026](2026-10-19-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
@@ -138,7 +138,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [13–14 October 2026](2026-10-14-OpinionWay.html) | OpinionWay <br> CNews |  |  |  |  |  |
 | [12–14 October 2026](2026-10-14-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI and Sud Radio |  |  |  |  |  |
 | [5–8 October 2026](2026-10-08-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
-| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat |  |  |  |  |  |
+| [24 September–7 October 2026](2026-10-07-Odoxa.html) | Odoxa <br> Le Nouvel Obs and Public Sénat | 0 | 0 | 0 | 0 | 0 |
 | [25–29 September 2026](2026-09-29-Ifop–Fiducial.html) | Ifop–Fiducial <br> LCI, Le Figaro and Sud Radio |  |  |  |  |  |
 | [22–24 September 2026](2026-09-24-HarrisInteractive.html) | Harris Interactive <br> M6 and RTL |  |  |  |  |  |
 | [17–21 September 2026](2026-09-21-YouGov.html) | YouGov <br> Le HuffPost |  |  |  |  |  |
